@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q4 Seatwork 1</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&family=Archivo+Black&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+
+            background: url('https://i.pinimg.com/736x/70/f8/1a/70f81a5c12e21caa16f9e184af877436.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            font-family: 'VT323', monospace;
+
+        }
+
+        .design-wrap {
+
+            position: relative;
+            padding: 20px;
+
+        }
+
+        .card-shadow {
+
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            width: 100%;
+            height: 100%;
+            background: #6a0dad; 
+            border: 3px solid black;
+            z-index: 1;
+
+        }
+
+        .login-card {
+
+            position: relative;
+            background: #000;
+            border: 4px solid #ff0000; 
+            width: 380px;
+            padding: 40px;
+            z-index: 2;
+            color: #fff;
+            background-image: repeating-linear-gradient(45deg, transparent, transparent 15px, rgba(255, 255, 255, 0.03) 15px, rgba(255, 255, 255, 0.03) 16px);
+
+        }
+
+        .pfp-sticker {
+
+            position: absolute;
+            top: -60px;
+            right: -30px;
+            width: 110px;
+            height: 110px;
+            border: 4px solid #ffff00; 
+            transform: rotate(10deg);
+            box-shadow: 5px 5px 0px #6a0dad; 
+            z-index: 3;
+            overflow: hidden;
+
+        }
+
+        .pfp-sticker img {
+
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+
+        }
+
+        h1 {
+
+            font-family: 'Archivo Black', sans-serif;
+            font-size: 2.5rem;
+            color: #ffff00; 
+            text-transform: uppercase;
+            letter-spacing: -2px;
+            margin-bottom: 20px;
+            -webkit-text-stroke: 1px #ff0000;
+
+        }
+
+        .tape {
+
+            position: absolute;
+            padding: 2px 15px;
+            font-weight: bold;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            z-index: 4;
+            border: 2px solid black;
+
+        }
+        .tape-1 {
+             top: -10px; left: 20px; transform: rotate(-5deg); background: #ff0000; color: white;
+             }
+        .tape-2 { 
+            bottom: -10px; right: 20px; transform: rotate(3deg); background: #6a0dad; color: white;
+         }
+
+        .cyber-input {
+
+            background: #fff !important;
+            border: 3px solid #000 !important;
+            border-radius: 0 !important;
+            color: #000 !important;
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            font-weight: bold;
+
+        }
+
+        .cyber-input:focus {
+
+            border-color: #ff6600 !important; 
+            box-shadow: 4px 4px 0px #ffff00;
+            outline: none;
+
+        }
+
+        .cyber-input::placeholder { color: #666; }
+
+        .btn-graphic {
+
+            background: #ffff00;
+            border: 3px solid black;
+            color: black;
+            font-family: 'Archivo Black', sans-serif;
+            font-size: 1.2rem;
+            border-radius: 0;
+            padding: 10px;
+            width: 100%;
+            transition: 0.1s;
+            box-shadow: 6px 6px 0px #ff0000;
+
+        }
+
+        .btn-graphic:active {
+
+            box-shadow: 0px 0px 0px;
+            transform: translate(6px, 6px);
+
+        }
+
+        summary { 
+            color: #ffff00; cursor: pointer; font-weight: bold; text-decoration: underline; 
+        }
+        
+        .status-box {
+
+            background: #6a0dad;
+            color: white;
+            font-weight: bold;
+            display: inline-block;
+            padding: 2px 12px;
+            margin-top: 20px;
+            border: 2px solid #ffff00;
+            
+        }
+    </style>
+</head>
+<body>
+
+    <div class="design-wrap">
+        <div class="card-shadow"></div>
+        
+        <div class="login-card">
+            <div class="tape tape-1">red shoe club</div>
+            <div class="tape tape-2">by. atrisha cañedo</div>
+
+            <div class="pfp-sticker">
+                <img src="https://i.pinimg.com/736x/12/2e/4a/122e4ad74e714e1b3d5cfadc87d7338b.jpg" alt="User">
+            </div>
+
+            <h1>CLUB LOG IN</h1>
+
+            <details ontoggle="trackToggle()">
+                <summary>HINTS</summary>
+                <p class="small text-white mt-1">ID: mrbeast67 | CODE: password123</p>
+            </details>
+
+            <form>
+                <input type="text" id="usr" class="form-control cyber-input" placeholder="ID">
+                <input type="password" id="pwd" class="form-control cyber-input" placeholder="CODE">
+
+                <button type="button" onclick="runAuth()" class="btn btn-graphic">ACCESS</button>
+            </form>
+
+            <div class="text-center mt-3">
+                <a href="https://docs.google.com/document/d/1OdjM1Rn1HLCM5oxXNVnugvGvgflu1iyJ7CRg4qFs86Q/edit?usp=sharing" class="text-white small text-decoration-none border-bottom" target="_blank">𓂇</a>
+            </div>
+
+            <div id="output" class="status-box">STATUS: IDLE</div>
+        </div>
+    </div>
+
+    <script>
+        const targetID = "mrbeast67"; 
+        const targetKEY = "password123"; 
+        let attemptNum = 0; 
+
+        function trackToggle() {
+            console.log("Hint Decrypted.");
+        }
+
+        function runAuth() {
+            const userIn = document.getElementById("usr").value;
+            const passIn = document.getElementById("pwd").value;
+            const screen = document.getElementById("output");
+
+            if (userIn === targetID && passIn === targetKEY) {
+                screen.innerHTML = "STATUS: GRANTED";
+                screen.style.background = "#ffff00";
+                screen.style.color = "#000";
+                window.alert("Welcome back, mrbeast67!");
+            } else {
+                attemptNum++;
+                screen.innerHTML = "STATUS: DENIED (" + attemptNum + ")";
+                screen.style.background = "#ff0000";
+                screen.style.color = "#fff";
+                window.alert("ERROR: INVALID CREDENTIALS.");
+            }
+        }
+    </script>
+</body>
+</html>
